@@ -11,6 +11,6 @@ Instructor: Girmay A.
 | Name | Student ID | GitHub username |
 | --- | --- | --- |
 | Samuel Alemu | 4939/17 | samuelalemu781-alt |
-| Ibtisam Kedir | 0349/17 | |
+| Ibtisam Kedir | 0349/17 | ibtu269 |
 | Remla Wondesen | 0544/17 | |
 | Betelhem Kassaye | 3709/17 | |
